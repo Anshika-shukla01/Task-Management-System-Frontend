@@ -1,36 +1,204 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+📌 Task Manager Frontend
+-----------------------------------------------------------
+-----------------------------------------------------------
+📝 Overview
 
-## Getting Started
+This is the frontend application for the Task Management System, built using Next.js (App Router) and TypeScript.
 
-First, run the development server:
+It connects to the backend API to provide:
 
-```bash
+Secure authentication
+
+Task management (CRUD)
+
+Search and filtering
+
+Responsive UI
+
+Token-based session handling
+
+Toast notifications
+
+The application is fully responsive and works on both desktop and mobile devices.
+---------------------------------------------------------------------------------
+🚀 Tech Stack
+
+Next.js (App Router)
+
+TypeScript
+
+React
+
+Tailwind CSS
+
+Axios / Fetch API
+
+JWT Authentication
+
+React Toast Notifications
+---------------------------------------------------
+🔐 Authentication Flow
+
+The application uses:
+
+✔ Access Token
+
+Stored after login
+
+Sent in request headers
+
+Used to access protected routes
+
+✔ Refresh Token
+
+Used to generate new access tokens
+
+Keeps user logged in
+
+Automatically handled in the application
+-----------------------------------------------------
+Flow:
+
+User logs in
+
+Tokens are received from backend
+
+Access token is stored
+
+API requests include token
+
+If token expires → refresh token is used
+
+User remains logged in
+-----------------------------------------------------
+✨ Features
+👤 Authentication
+
+Login page
+
+Registration page
+
+Token storage
+
+Auto login session
+
+Logout functionality
+------------------------------------------------------
+📋 Task Dashboard
+
+Display all tasks
+
+Responsive design
+
+Clean UI layout
+
+Real-time updates after actions
+-----------------------------------------------------
+🔎 Search & Filtering
+
+Search tasks by keyword
+
+Filter by status
+
+Combined search + filter support
+----------------------------------------------------
+🛠 CRUD Operations
+
+Add Task
+
+Edit Task
+
+Delete Task
+
+Toggle Task Status
+----------------------------------------------------------------
+🔔 Notifications
+
+Success toasts
+
+Error handling messages
+
+Simple user feedback system
+------------------------------------------------------------
+📁 Project Structure (Example)
+task-manager-frontend/
+│
+├── app/
+│   ├── login/
+│   ├── register/
+│   ├── dashboard/
+│
+├── components/
+├── services/
+├── hooks/
+├── types/
+├── utils/
+├── public/
+└── .env.local
+⚙ Environment Variables
+
+Create a .env.local file:
+-------------------------------------------------------
+NEXT_PUBLIC_API_URL=http://localhost:5000
+----------------------------------------------
+If deployed, replace with your backend live URL.
+---------------------------------------------------
+🏃‍♂️ How to Run Locally
+------------------------------------
+1️⃣ Install Dependencies
+npm install
+-------------------------------------
+2️⃣ Create .env.local
+
+Add backend API URL.
+------------------------------------
+3️⃣ Run Development Server
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Application will run at:
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+http://localhost:3000
+------------------------------------------------
+📱 Responsive Design
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+Mobile-friendly layout
 
-## Learn More
+Clean dashboard UI
 
-To learn more about Next.js, take a look at the following resources:
+Works on all screen sizes
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+Optimized for usability
+------------------------------------------------
+🔄 API Integration
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+The frontend communicates with the backend using REST APIs for:
 
-## Deploy on Vercel
+Authentication
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+Task CRUD operations
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Search & filtering
+
+Token refresh
+
+All protected requests include the Access Token.
+-------------------------------------------------
+🎯 Project Status
+
+✔ Login & Registration Working
+✔ Token Authentication Implemented
+✔ Task Dashboard Complete
+✔ CRUD Operations Working
+✔ Search & Filtering Implemented
+✔ Responsive UI
+✔ Notifications Added
+---------------------------------------------------------
+👨‍💻 Author
+
+Part of the Task Management System project using:
+
+Node.js (Backend)
+
+SQLite Database
+
+Next.js + TypeScript + Tailwind (Frontend)
